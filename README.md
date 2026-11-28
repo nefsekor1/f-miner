@@ -18,3 +18,15 @@ High-performance NVIDIA CUDA Tensor Core miner for **Pearl (`PRL`)** (`pearlhash
    - **Pass:** `x`
    - **Extra config arguments:** `--cert-version auto --log-interval 10`
 2. Riginize uygulayın; canlı loglar için Hive Shell'de `miner log` çalıştırın.
+
+## Desteklenen havuzlar
+
+f-miner seçtiğiniz havuzda kazar (dev fee her zaman ayrı bir bağlantıyla Kryptex üzerinden alınır). Flight Sheet'te **Pool URL** alanına istediğiniz havuzu yazın:
+
+| Havuz | Pool URL örneği |
+|---|---|
+| Kryptex | `stratum+ssl://prl.kryptex.network:8048` (TCP: `stratum+tcp://prl.kryptex.network:7048`, Avrupa: `prl-eu.kryptex.network`) |
+| HeroMiners | `stratum+ssl://de.pearl.herominers.com:1200` (bölgeler: us, ca, de, fr, fi, ru, hk, sg, tr, au, br …) |
+| LuckyPool | `stratum+ssl://pearl-eu1.luckypool.io:3360` (kendinden imzalı sertifika; anahtarı miner içinde sabitlenmiştir) |
+
+Şemasız adres (`host:port`) yazılırsa önce TLS, olmazsa düz TCP denenir. Birden fazla Pool URL verilirse sırayla yedek olarak kullanılır.
