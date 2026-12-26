@@ -2,7 +2,7 @@
 
 NVIDIA CUDA madenci, **HiveOS Custom Miner** paketi olarak, **%1 dev fee** ile. Birincil coin **Pearl (`PRL`)** (`pearlhash` / NoisyGEMM `Int7xInt7ToInt32`); aynı binary ayrıca Qubitcoin, Decred, Quantus ve Nebius (NEB) modlarını da içerir (aşağıdaki **Algoritmalar** bölümüne bakın).
 
-> **Durum / olgunluk:** PRL sahada kullanılıyor. QBC, DCR, QTC ve NEB kodda var ama canlı bir havuzda kabul edilmiş pay henüz doğrulanmadı; bunları deneysel sayın.
+> **Durum / olgunluk:** PRL sahada kullanılıyor ve gerçek rig'lerde kabul edilmiş paylarla doğrulandı. QBC, DCR, QTC ve NEB kodda var ama canlı bir havuzda kabul edilmiş pay henüz doğrulanmadı; bunları deneysel sayın.
 
 ## Özellikler / Features
 - **%1 Dev Fee**: Madenci açılışta bir kez ve sonra **saatte bir 36 saniye** geliştirici adresine yönlendirilir (1 saatlik döngünün %1'i). Kazım cüzdanı dev adresiyle aynıysa fee oturumu otomatik devre dışı kalır. PRL dev adresi: `prl1p8jvnu779jkuhm3s7f05vjsmwe82cnmrw86fqss2hpaf0aljajrzse8y3e2`.
@@ -59,8 +59,8 @@ f-miner, Pearl havuzlarının ortak kullandığı **nesne tabanlı Pearl stratum
 
 - **Test edildi (kabul edilmiş pay görüldü):** Kryptex — `stratum+ssl://prl.kryptex.network:8048` (TCP: `:7048`, Avrupa: `prl-eu.kryptex.network`); 2Miners — SOLO havuzunda doğrulandı, paylar kredilendi (PPLNS `stratum+tcp://prl.2miners.com:1818` henüz canlı görülmedi).
 - **Çalışması beklenir, henüz pay doğrulanmadı (aynı lehçe):** Suprnova (`prl.suprnova.cc`), LuckyPool (`stratum+ssl://pearl-eu1.luckypool.io:3360`, sertifika sabit), HeroMiners (`stratum+ssl://<bölge>.pearl.herominers.com:1200`; bölgeler: us, ca, de, fr, fi, ru, hk, sg, **tr**, au, br …), pearlhash.io (`pearl-eu-1.pearlhash.io:9000`), PearlFortune (`global.pearlfortune.org:8888`, SSL).
-- **Lehçesi doğrulanmadı:** pearlhash.xyz, Peryn, JetSki.
-- **F2Pool** (`pearl.f2pool.com:5500`): hesap gerektirir ve boşta bağlantıyı düşürür; `PRL_KEEPALIVE` ile kullanın (aşağıya bakın).
+- **Uyumluluğu henüz doğrulanmadı:** pearlhash.xyz, Peryn, JetSki.
+- **F2Pool** (`pearl.f2pool.com:5500`): hesap gerektirir ve boşta bağlantıyı düşürür; Extra config'e `--keepalive 15` ekleyerek kullanın (aşağıya bakın).
 
 Şemasız adres (`host:port`) yazılırsa önce TLS, olmazsa düz TCP denenir. Birden fazla `-o` / Pool URL yedek olarak sırayla kullanılır.
 
